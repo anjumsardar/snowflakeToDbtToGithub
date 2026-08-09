@@ -2,7 +2,7 @@
 name: tasty_bytes
 version: "1.0"
 config-version: 2
-profile: tasty_bytes
+#profile: tasty_bytes
 
 ## Sources
 model-paths: [models]
